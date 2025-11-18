@@ -1,0 +1,19 @@
+# Open WebUI Manager Requirements
+# This application uses only Python standard library modules
+
+# Core GUI framework (included with Python)
+# tkinter
+
+# Process management and system operations (included with Python)
+# subprocess
+# threading  
+# queue
+# os
+# signal
+# sys
+
+# Date/time functionality (included with Python)
+# datetime
+
+# Note: This application requires Python 3.6+ and uses only standard library modules.
+# No additional packages need to be installed via pip.
